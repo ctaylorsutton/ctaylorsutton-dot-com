@@ -123,6 +123,8 @@ plugins:
   enabled: true
 - source: '@quartz-community/tag-page'
   enabled: true
+  options: 
+    showFolderCount: false
 - source: '@quartz-community/explorer'
   enabled: false
   options:
