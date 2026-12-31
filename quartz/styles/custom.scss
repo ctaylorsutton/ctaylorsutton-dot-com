@@ -1,3 +1,56 @@
 @use "./variables.scss" as *;
 
-// put your custom CSS here!
+@font-face { font-family: "iA Writer Quattro"; src: url("static/fonts/iAWriterQuattroS-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "iA Writer Quattro"; src: url("static/fonts/iAWriterQuattroS-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "iA Writer Quattro"; src: url("static/fonts/iAWriterQuattroS-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "iA Writer Quattro"; src: url("static/fonts/iAWriterQuattroS-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "iA Writer Mono"; src: url("static/fonts/iAWriterMonoS-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+
+article {
+  line-height: 1.7;
+  max-width: 42rem;
+}
+
+article h1, article h2 {
+  border-bottom: 1px solid var(--lightgray);
+  padding-bottom: 0.3rem;
+}
+
+article p a, article li a, article a.internal {
+  background: none;
+  padding: 0;
+  font-weight: 400;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+article blockquote {
+  border-left: 3px solid #b9b9b9;
+  color: #5c5c5c;
+}
+
+article .text-highlight {
+  border: 0.5px solid rgb(224, 178, 30);
+  border-radius: 3px;
+  /* Close the outline on every line when a highlight wraps */
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+/* Thin vertical guides on nested lists */
+article li > ul, article li > ol {
+  border-left: 1px solid var(--lightgray);
+  padding-left: calc(40px - 1px);
+}
+
+/* TODO: Alternate checkboxes ([!], [?], [-], and so on)
+   Until these are styled, every symbol shows as a checked box, so don't publish them.
+   - Source: section 4 of the Commonplace theme (themes/Commonplace/theme.css in the notes vault)
+   - Hide Quartz's own checkmark (input[type="checkbox"]:checked::after)
+   - Bring over the icon colors (--color-red, --color-yellow, and so on)
+   - Add them to the Quartz Site theme in Obsidian at the same time */
+
+/* Hide the "Created with Quartz" line in the footer */
+footer[data-quartz-plugin="footer"] > p:first-child {
+  display: none;
+}
