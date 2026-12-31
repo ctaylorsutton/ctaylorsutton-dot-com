@@ -7,4 +7,4 @@ I'm a content strategist. I redesign information architecture, build content sys
 
 I trained in philosophy, and it still shapes how I think about the way people make sense of information.
 
-[Work](work/index.md) · [Now](now.md) · [Email](mailto:Taylor@CTaylorSutton.com) · [LinkedIn](YOUR-LINKEDIN-URL)
+[Work](work/index.md) · [Now](now.md) · [Email](mailto:Taylor@CTaylorSutton.com) · [LinkedIn](https://www.linkedin.com/in/ctaylorsutton/)
