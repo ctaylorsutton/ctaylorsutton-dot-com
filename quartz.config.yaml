@@ -125,6 +125,8 @@ plugins:
   enabled: true
 - source: '@quartz-community/explorer'
   enabled: false
+  options:
+    title: Pages
   layout:
     position: left
     priority: 50
