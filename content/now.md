@@ -8,7 +8,7 @@ description: What Taylor Sutton is working on this season.
 ## What I'm Doing
 
 **Managing product marketing content at Walmart Marketplace**
-- Governance, content ops, and standing up a real strategy practice are the orders of the day.
+- Governance, content ops, and standing up a content strategy practice are the orders of the day.
 
 **Migrating my website from SquareSpace to Quartz**
 - Thanks for being along for the ride. 
@@ -31,7 +31,7 @@ description: What Taylor Sutton is working on this season.
 	- Cf. the [*Object Lessons* series](https://www.bloomsbury.com/us/series/object-lessons/) from Bloomsbury
 
 **Python automations**
-- Watching my colleagues struggle with hallucinations has only emphasized the value of good, deterministic automations.
+- Watching AI struggle with hallucinations has only emphasized the value of good, deterministic automations.
 
 **Stoicism and patience**
 >“Every event has two handles, one by which it can be carried, and one by which it can’t. If your brother does you wrong, don’t grab it by his wronging, because this is the handle incapable of lifting it. Instead, use the other—that he is your brother, that you were raised together, and then you will have hold of the handle that carries.”
