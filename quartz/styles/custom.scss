@@ -54,3 +54,15 @@ article li > ul, article li > ol {
 footer[data-quartz-plugin="footer"] > p:first-child {
   display: none;
 }
+
+/* Backup fonts, in case a font file doesn't load */
+:root {
+  --titleFont: "iA Writer Quattro", system-ui, sans-serif;
+  --headerFont: "iA Writer Quattro", system-ui, sans-serif;
+  --bodyFont: "iA Writer Quattro", system-ui, sans-serif;
+  --codeFont: "iA Writer Mono", ui-monospace, monospace;
+}
+
+:root :is(h1, h2, h3, h4, h5, h6) {
+  font-family: var(--headerFont);
+}
