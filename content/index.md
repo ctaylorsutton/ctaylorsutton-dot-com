@@ -5,7 +5,7 @@ description: Taylor Sutton is a writer and content strategist who helps complica
 
 That's how my first marketing boss put it in an interview: "I need someone who can solve problems with words." She made me an offer about three weeks later.
 
-My dream job is probably somewhere between novelist and information architect, because "philosopher in residence" hasn't paid well since hemlock went out of vogue in Athens. These days, I'm  a content strategist at Walmart Marketplace, helping complex product information make sense.
+My dream job is probably somewhere between novelist and information architect, because "philosopher in residence" hasn't paid well since hemlock went out of vogue in Athens. These days, I do content strategy at Walmart Marketplace, helping complex product information make sense.
 
 ## Work
 
