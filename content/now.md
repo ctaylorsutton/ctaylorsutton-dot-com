@@ -10,7 +10,7 @@ description: What Taylor Sutton is working on this season.
 **Managing product marketing content at Walmart Marketplace**
 - Governance, content ops, and standing up a content strategy practice are the orders of the day.
 
-**Migrating my website from SquareSpace to Quartz**
+**Migrating my website from Squarespace to Quartz**
 - Thanks for being along for the ride. 
 
 **Shoring up my UX writing fundamentals with courses from UXCC**
